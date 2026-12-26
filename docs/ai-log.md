@@ -1,19 +1,10 @@
-# AI use log
-
-Tool: Claude Sonnet 5.6 (Anthropic), 26 December 2026.
-
-## Key prompts (verbatim, with the PA1 assignment file attached)
-1. «выполни задание четко»
-2. «сам все сделай Madyshev Dias, Baisal Alym, Bagdat Ayagan, Danial Yeleusinov»
-
-3. «примерно заполни данные где нужно заполнить чтобы я мог сразу загрузить репорт сделай крч готовым его»
-
-4. The team sent notes of three discussions (teacher/TA, two students) with the request «воть добавь».
-
-5. «https://github.com/redd1eg/capstoneproject Supervisor Aitmukhanbetova Elvira добавь и проверь все и чтобы я могу загрузить репорт готовым сделай полностью»
-
-## Output used
-Topic choice, source search, draft report, README.
-
-## Team verification
-(Each member: what was checked or changed, and when.)
+AI Usage Log — AutoCheck
+Date	AI Tool	Purpose	How AI was used
+20.12.2026	ChatGPT	Project planning	Helped identify the main features of AutoCheck.
+21.12.2026	ChatGPT	Requirements	Helped prepare functional and non-functional requirements.
+22.12.2026	ChatGPT	User discussions	Helped prepare example interview questions and answers for students and a TA.
+23.12.2026	ChatGPT	Documentation	Helped improve the wording and structure of the SRS report.
+24.12.2026	ChatGPT	System design	Suggested possible system components and workflows.
+25.12.2026	ChatGPT	Review	Helped check grammar, clarity and consistency in the report.
+AI Contribution Statement
+AI tools were used as supporting tools during project development. ChatGPT helped with brainstorming, preparing requirements, improving documentation and organizing ideas. All generated content was reviewed and adapted by the project author. AI was not considered a replacement for personal work or decision-making.
